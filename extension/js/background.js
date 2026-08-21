@@ -28,11 +28,11 @@ async function injectReader(tabId) {
 
   await chrome.scripting.insertCSS({
     target: { tabId },
-    files: ['content.css'],
+    files: ['css/content.css'],
   });
   await chrome.scripting.executeScript({
     target: { tabId },
-    files: ['engine.js', 'content.js'],
+    files: ['js/engine.js', 'js/content.js'],
   });
 }
 
